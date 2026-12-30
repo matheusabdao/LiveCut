@@ -44,6 +44,12 @@ output/
 *.log
 *.tmp
 
+# Frontend tooling (Vite / React). The produced bundle in web/ IS committed so
+# the app runs from source without a Node toolchain.
+frontend/node_modules/
+frontend/.vite/
+*.tsbuildinfo
+
 # Provisioned runtime resources (FFmpeg + Whisper models)
 components/
 

@@ -23,7 +23,7 @@ from livecut import app_paths, crash, user_settings
 from livecut.user_settings import phrase_texts
 
 APP_TITLE = "LiveCut"
-WINDOW_SIZE = (1000, 680)
+WINDOW_SIZE = (1120, 740)
 
 
 class LiveCutApi:
