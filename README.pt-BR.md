@@ -1,7 +1,7 @@
 # LiveCut
 
 O LiveCut transforma o VOD de uma live em clipes prontos pra postar, sozinho e 100% no seu
-computador. Sem upload, sem conta, sem nuvem, sem chave de API. Meu objetivo aqui é atingir e ajudar streamers e clipadores.
+computador. Sem upload, nao precisa de conta, sem nuvem, sem chave de API. Meu objetivo aqui é atingir e ajudar streamers e clipadores.
 
 [English](README.md) · **Português**
 
