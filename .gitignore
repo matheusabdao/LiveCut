@@ -10,8 +10,8 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
-lib64/
+/lib/
+/lib64/
 parts/
 sdist/
 var/
@@ -50,8 +50,9 @@ frontend/node_modules/
 frontend/.vite/
 *.tsbuildinfo
 
-# Provisioned runtime resources (FFmpeg + Whisper models)
-components/
+# Provisioned runtime resources (FFmpeg + Whisper models).
+# Root-anchored so it does not swallow frontend/src/components/.
+/components/
 
 # Packaging
 *.spec
